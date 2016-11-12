@@ -1,5 +1,8 @@
 This page will go over the steps necessary to set up an item interface in the form of a new mod.
 
+* [Setting up the Interface](#interface)
+* [Setting up the Item](#item)
+
 ## Interface
 
 Interfaces utilizing this mod are set up the same way as any other interface. In this section we'll only copy an empty template interface. This guide will not help you set up the contents of your interface (eg. adding your own widgets).
