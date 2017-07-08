@@ -73,9 +73,9 @@ The values of `primary` and `alt` parameters can both be set or omitted. The bel
 
 | Primary | Alt | Result |
 | --- | --- | --- | 
-| true | true | Both work. |
-| nil | nil | Both work. |
-| true | false | Only primary fire. |
-| true | nil | Only primary fire. |
-| false | nil | Only alt fire. |
-| false | false | Error. |
+| `true` | `true` | Both work. |
+| `nil` | `nil` | Both work. |
+| `true` | `false` | Only primary fire. |
+| `true` | `nil` | Only primary fire. |
+| `false` | `nil` | Only alt fire. |
+| `false` | `false` | Error. |
