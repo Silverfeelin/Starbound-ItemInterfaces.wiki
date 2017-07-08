@@ -62,12 +62,12 @@ As you can see, the parameters are contained in the `itemInterface` table. The b
 
 | Parameter | Description |
 | --- | --- |
-| path | Asset path to the interface configuration file. |
-| type | Usually `ScriptPane`. You might be able to use this library for other interface types as well, such as `OpenTeleportDialog`. |
-| holding | *Optional. Defaults to `true`.*<br>Determines whether the item will show up as being held. |
-| shift | *Optional.*<br>Determines whether the `shift` (walking) key should be held down to open the interface. If omitted, this value is not checked when opening the interface. |
-| primary | *Optional*<br>Determines whether primary fire can open the interface.<br>The next table describes how the `primary` and `alt` values interact with each other.
-| alt | Determines whether alt fire can open the interface.<br>The next table describes how the `primary` and `alt` values interact with each other.
+| `path` | Asset path to the interface configuration file. |
+| `type` | Usually `ScriptPane`. You might be able to use this library for other interface types as well, such as `OpenTeleportDialog`. |
+| `holding` | *Optional. Defaults to `true`.*<br>Determines whether the item will show up as being held. |
+| `shift` | *Optional.*<br>Determines whether the `shift` (walking) key should be held down to open the interface. If omitted, this value is not checked when opening the interface. |
+| `primary` | *Optional*<br>Determines whether primary fire can open the interface.<br>The next table describes how the `primary` and `alt` values interact with each other.
+| `alt` | Determines whether alt fire can open the interface.<br>The next table describes how the `primary` and `alt` values interact with each other.
 
 The values of `primary` and `alt` parameters can both be set or omitted. The below table describes how the two values interact with each other. The value `nil` means the parameter is omitted (or set to `null` in JSON).
 
